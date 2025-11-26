@@ -1,0 +1,92 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+ENV*/
+.python-version
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Pytest / Coverage
+# -------------------------
+htmlcov/
+.tox/
+coverage.xml
+coverage/
+.cache/
+pytest_cache/
+
+# -------------------------
+# Mypy / Ruff / Black
+# -------------------------
+.mypy_cache/
+.ruff_cache/
+.black/
+.pyre/
+
+# -------------------------
+# Environment files
+# -------------------------
+*.env
+*.env.*
+.env.local
+.env.production
+.env.dev
+
+# -------------------------
+# Build and distribution
+# -------------------------
+dist/
+build/
+*.bak
+
+# -------------------------
+# FastAPI Specific
+# -------------------------
+# SQLite DBs (if using)
+*.db
+*.sqlite3
+
+# Static files (optional)
+staticfiles/
+uploads/
+media/
+
+# -------------------------
+# Docker
+# -------------------------
+docker-compose*.yaml
+docker-compose*.yml
+*.dockerfile
+docker/
