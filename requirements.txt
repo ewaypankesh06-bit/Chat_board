@@ -5,3 +5,4 @@ langgraph
 langchain-openai
 python-dotenv
 langchain-groq
+beautifulsoup4
